@@ -1,0 +1,1 @@
+Nothing is here in this wiki, so get out!
